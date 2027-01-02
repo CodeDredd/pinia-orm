@@ -1,4 +1,4 @@
-[![Pinia ORM banner](./.github/assets/banner.png)](https://github.com/storm-tail/pinia-orm)
+[![Pinia ORM banner](../../.github/assets/banner.png)](https://github.com/storm-tail/pinia-orm)
 
 [![npm version][npm-version-src]][npm-version-href]
 [![npm downloads][npm-downloads-src]][npm-downloads-href]
